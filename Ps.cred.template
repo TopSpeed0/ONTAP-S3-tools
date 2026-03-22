@@ -1,0 +1,16 @@
+# ============================================
+# Ps.cred.template
+# AWS CLI credential setup for S3 profiles
+# Edit the values below, then dot-source this file:
+#   $profileSrc = "src"; $profileDst = "dst"; . .\Ps.cred.template
+# ============================================
+
+# Source credentials
+aws configure set aws_access_key_id "YOUR_ACCESS_KEY_ID" --profile $profileSrc
+aws configure set aws_secret_access_key "YOUR_SECRET_ACCESS_KEY" --profile $profileSrc
+aws configure set region "us-east-1" --profile $profileSrc
+
+# Destination credentials
+aws configure set aws_access_key_id "YOUR_ACCESS_KEY_ID" --profile $profileDst
+aws configure set aws_secret_access_key "YOUR_SECRET_ACCESS_KEY" --profile $profileDst
+aws configure set region "us-east-1" --profile $profileDst
